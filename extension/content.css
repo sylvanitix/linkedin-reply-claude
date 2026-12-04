@@ -1,0 +1,5 @@
+.lrx-bar { display: flex; gap: 6px; align-items: center; padding: 6px 12px; border-top: 1px solid #e8e8e8; }
+.lrx-btn { background: #d97757; color: #fff; border: 0; border-radius: 16px; padding: 6px 14px; font-weight: 600; cursor: pointer; white-space: nowrap; }
+.lrx-btn:disabled { opacity: .6; cursor: wait; }
+.lrx-hint { flex: 1; min-width: 0; border: 1px solid #ccc; border-radius: 16px; padding: 5px 12px; font-size: 13px; }
+.lrx-err { color: #b00020; font-size: 12px; }

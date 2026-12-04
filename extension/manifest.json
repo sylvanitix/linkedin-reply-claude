@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "Réponse LinkedIn (Claude)",
+  "version": "1.0",
+  "description": "Un bouton dans la messagerie LinkedIn qui prépare la réponse avec Claude.",
+  "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAmNs87nl9HPF2Qdcn4JIj79FyJmIal3yGahmKFFrZeGjUbfXTwQE11sKGi8mz7skiLDbipY734K4lCD2irErAOBsxkLvLA++YG4+CFmasF1dcY+6DSdIvNYWLhzr6RFbIPglrAJvGj9wMQi5P7xBMQxxORbx2awCNzVvp4DC2BDWpXMw61HH7iSVuIi67f3qM45Jou3ALl0b+6DAnvqZGJeiAQaQfszH8kmK5VJ14Bs0e1bMRQBoANQVW2959hEa73X0Dmgjg3nBgqqNv/IekVKCgYH/u1Dz/TJDCkuMYHYTw42cWceoJn39L4JrIWoUifjeJKD5viTThuD3tyECthQIDAQAB",
+  "permissions": ["nativeMessaging"],
+  "background": { "service_worker": "background.js" },
+  "content_scripts": [{
+    "matches": ["https://www.linkedin.com/*"],
+    "js": ["content.js"],
+    "css": ["content.css"]
+  }]
+}
